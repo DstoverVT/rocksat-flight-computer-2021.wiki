@@ -1,5 +1,4 @@
 **I. Software Structure**  
-[Sensor Code Hyperlink](https://code.vt.edu/space_at_vt/rocksat-x/rocksat2021/adsb_payload/-/tree/main/msp432_flight_computer/MSP432_sensors_software/SensorFlightControllerMain)  
 Top-down view of RockSat 2021 sensors software, written in C++  
 - **(Top-level) SensorFlightControllerMain.ino**: Main program written in Arduino/Energia language (basically C++) that is executed by the microcontroller  
   -  **DataConfig.h and DataConfig.cpp**: Used to allow user to configure where the program should output sensor data (Serial monitor and SD card) and for which sensors
